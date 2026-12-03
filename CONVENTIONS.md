@@ -141,12 +141,13 @@ $$
 $$ {#eq-gp-mean}
 ```
 
-Label only the equations the text refers to. Shared macros live in
-`src/pipeline/macros.ts` (`\R \E \Var \Cov \N \GP \X \D \KL \argmax \T \vx \vy
-\vf \vk \vmu \mK \mI \mL \mSigma \EI \UCB \EUBO`, and others); use them so
-notation is identical everywhere, and add to the notation appendix when you add
-one. Vectors are bold lowercase (`\vx`), matrices bold uppercase (`\mK`),
-transpose is `^\T`.
+Label only the equations the text refers to. Shared macros come from the
+engine, bookkit's `pipeline/macros.ts` (`\R \E \Var \Cov \N \X \D \KL \argmax
+\T \vx \vy \vf \vk \vmu \mK \mI \mL \mSigma`, and others), and from this book's
+`macros` in `book.config.ts` (`\GP \EI \PI \UCB \EUBO`); use them so notation is
+identical everywhere. A new macro goes in `book.config.ts`, and into the
+notation appendix. Vectors are bold lowercase (`\vx`), matrices bold
+uppercase (`\mK`), transpose is `^\T`.
 
 Book-wide notation, settled during review:
 
@@ -178,7 +179,7 @@ Book-wide notation, settled during review:
 [-@thurstone1927law]                                 (year only)
 ```
 
-Keys live in `refs/*.bib`. Find a key with `node tools/refs/lookup.ts <url |
+Keys live in `refs/*.bib`. Find a key with `npx bookkit refs-lookup <url |
 arXiv id | DOI | title words>`. Add a missing work to `refs/foundations.bib`
 (textbooks and classics) or `refs/additions.bib` (anything else), with a DOI or
 stable URL and an `evidence` field. An unknown key fails the build.
@@ -281,16 +282,22 @@ defaults.
 
 A figure module declares parameters and renders a state to SVG with a pure
 function; the build renders it statically (so it works without script) and the
-browser hydrates it with controls. The contract is `src/figures/types.ts`;
-read `src/figures/gp-posterior.ts` as the reference implementation. There is no
-registry to edit: every `src/figures/<name>.ts` is a figure named `<name>`.
+browser hydrates it with controls. The contract is bookkit's
+`figures/types.ts`; read `src/figures/gp-posterior.ts` as the reference
+implementation. There is no registry to edit: every `src/figures/<name>.ts`
+is a figure named `<name>`.
 
 Rules:
 
 - **Pure.** `render(state)` reads nothing but its arguments: no DOM, no clock,
-  no `Math.random` (use `lib/random.ts` with a `seed` parameter).
+  no `Math.random` (use bookkit's `figures/lib/random.ts` with a `seed`
+  parameter).
 - **Width.** One viewBox unit is one CSS pixel. The build renders at 660 and
-  330 px; below 480 px, stack and simplify.
+  330 px; below 480 px, stack and simplify. On a column narrower than 660 px
+  a button under the figure opens it over the whole screen, drawn at 660 px
+  and scaled to fit, with its controls in a panel below. There two fingers
+  zoom and pan; one finger still reaches `pointer`, or pans a figure that has
+  none. A figure needs nothing of its own for this view.
 - **Colors by role**, from `lib/theme.ts`: `C.truth` for the unknown objective
   (dashed), `C.model` and `C.band` for the surrogate, `C.acq` and `C.acqFill`
   for the acquisition function and the next query, `C.ink` for observations,
@@ -299,9 +306,11 @@ Rules:
   `frameAxes`, `curve`, `band`, `dots`, `vline`, `legend`, `hitArea`), so every
   chapter's plots have the same margins and roles.
 - **Shared math.** Kernels, GP regression, the Laplace preference model, and
-  acquisition functions are in `lib/gp.ts`, `lib/acq.ts`, `lib/stats.ts`,
-  `lib/linalg.ts`. The running objective is `lib/objectives.ts` (`running`).
-  Reuse them; if you need something new, add it to the library.
+  acquisition functions are this book's, in `lib/gp.ts` and `lib/acq.ts`;
+  statistics, linear algebra, and random numbers are bookkit's
+  (`bookkit/figures/lib/stats.ts`, `linalg.ts`, `random.ts`). The running
+  objective is `lib/objectives.ts` (`running`). Reuse them; if you need
+  something new, add it to this book's `src/figures/lib/`.
 - **Interaction.** Sliders, choices, and toggles come from the parameter
   declarations. A `data` parameter holds a serialized list (observations,
   duels). `pointer(p, e)` turns clicks into new parameters; `e.data` holds data
@@ -315,15 +324,17 @@ Rules:
 - **Labels** live in `labels.en`; `labels.zh` comes with the Chinese edition.
 - **Captions** say what to look at and which values are illustrative.
 
-Verify every figure: `npm run build && node tools/shots.ts --fig <name>
+Verify every figure: `npm run build && npx bookkit shots --fig <name>
 en/<chapter>.html` writes screenshots at 1280 px (light) and 390 px (dark) plus
 a static render to `.cache/shots/`, and reports hydration failures, console
-errors, and horizontal overflow. Look at the images.
+errors, and horizontal overflow. Look at the images. `npx bookkit large`
+opens the two figures `large` names in `book.config.ts` on a phone-sized touch
+screen and checks the pinch, the pan, and a tap while zoomed.
 
 ## Working from the literature
 
 - **Cite primary sources**: the paper, the proceedings, the software release,
-  never a secondary summary of them. `node tools/refs/lookup.ts <URL>` finds
+  never a secondary summary of them. `npx bookkit refs-lookup <URL>` finds
   the bibliography key of a paper by its URL.
 - **Keep every number and qualifier exactly** as the source states it
   (preprint, only the abstract read); settle a venue on a primary page before
@@ -341,12 +352,16 @@ and draft. Set the status in the front matter when you finish a pass.
 
 ## Commands
 
+The engine, bookkit, is a checkout beside this repository at the commit
+`book.config.ts` pins; the README says how to set it up.
+
 ```bash
 npm install
 npm run build                    # build _site/, fail on any error
 npm run dev                      # rebuild on change, serve at http://localhost:4400
-node tools/shots.ts <page.html>  # screenshots and checks for built pages
-node tools/shots.ts --all        # check every page
-node tools/refs/lookup.ts <q>    # find a citation key
+npx bookkit shots <page.html>    # screenshots and checks for built pages
+npx bookkit shots --all          # check every page
+npx bookkit large                # the large view of two figures on a phone
+npx bookkit refs-lookup <q>      # find a citation key
 make deploy                      # build and publish to changkun.de/bobook
 ```
