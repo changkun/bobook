@@ -107,7 +107,7 @@ function describe(st: State<P>): string {
 
 interface View { cx: number; cy: number; s: number; yaw: number; pitch: number }
 
-// Data coordinates in [-R, R]^3 to the unit cube that lib/nd.ts projects.
+// Data coordinates in [-R, R]^3 to the unit cube that bookkit/figures/lib/nd.ts projects.
 const toUnit = (v: number[]) => v.map((c) => c / (2 * R) + 0.5);
 const proj = (vw: View, v: number[]) => project(toUnit(v), vw.yaw, vw.pitch, vw.cx, vw.cy, vw.s);
 
