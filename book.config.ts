@@ -20,4 +20,11 @@ export default defineBook({
     "\\UCB": "\\operatorname{UCB}",
     "\\EUBO": "\\operatorname{EUBO}",
   },
+  // The two figures `bookkit large` opens on a phone: econ-loss-aversion takes
+  // pointer input (a tap on the plot sets the loss aversion lambda),
+  // acq-improvement does not.
+  large: {
+    pointer: "en/perspectives/04-economics.html#fig-econ-loss-aversion", param: "lambda",
+    plain: "en/bo/02-acquisition-functions.html#fig-acq-improvement",
+  },
 });
