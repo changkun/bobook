@@ -312,6 +312,8 @@ details.callout[open] > summary::before { content: "▾ "; }
 .fig-top { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: flex-end; justify-content: space-between; margin-bottom: 6px; }
 .fig-controls { display: flex; flex-wrap: wrap; gap: 8px 20px; font: 400 13px/1.3 var(--font-ui); color: var(--ink-2); flex: 1 1 320px; }
 .fig-ctl { display: flex; align-items: center; gap: 8px; min-width: 0; }
+/* A control whose `requires` is not met (bookkit/figures/runtime/controls.ts). */
+.fig-ctl-off { opacity: 0.45; }
 .fig-range { flex: 1 1 220px; }
 .fig-range input { flex: 1; min-width: 80px; accent-color: var(--accent); }
 .fig-ctl-name { white-space: nowrap; color: var(--ink-2); }
@@ -340,6 +342,19 @@ details.callout[open] > summary::before { content: "▾ "; }
 .fig-interactive [data-fig-hit] { cursor: pointer; }
 .fig-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 .fig-error { color: var(--fig-bad); font-size: 13px; }
+/* Open large: on a column narrower than the desktop width, the button under
+   a figure opens it over the whole screen, drawn at the desktop width, with
+   its controls in a panel under it (bookkit/figures/runtime/large.ts). The
+   panel is a container, so the narrow layout of the controls applies there too. */
+.fig-open { display: block; margin: 6px 0 2px auto; }
+.fig-open[hidden] { display: none; }
+@media print { .fig-open { display: none; } }
+.fig-large { position: fixed; inset: 0; z-index: 90; display: flex; flex-direction: column; background: var(--fig-paper); color: var(--ink); touch-action: none; overscroll-behavior: contain; }
+.fig-large-bar { display: flex; align-items: center; gap: 8px; padding: max(8px, env(safe-area-inset-top)) 12px 8px; border-bottom: 1px solid var(--rule); background: var(--bg); }
+.fig-large-title { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 600 13.5px/1.3 var(--font-ui); color: var(--ink); }
+.fig-large-view { position: relative; flex: 1 1 auto; min-height: 0; overflow: hidden; touch-action: none; }
+.fig-large-canvas { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.fig-large-panel { container-type: inline-size; flex: 0 1 auto; max-height: 38vh; overflow: auto; overscroll-behavior: contain; touch-action: pan-y; padding: 8px 12px max(8px, env(safe-area-inset-bottom)); border-top: 1px solid var(--rule); background: var(--bg); }
 [data-fig-set] { cursor: pointer; }
 
 .fig-transport { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; align-items: center; font: 400 12.5px/1.3 var(--font-ui); color: var(--ink-2); margin: 4px 0 6px; }
