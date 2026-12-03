@@ -2,6 +2,10 @@
 # editions, the Chinese edition against the English one, and every page in
 # a browser at desktop and phone width. Publishing is done by the author with
 # `make deploy`, not here.
+#
+# The site is built by bookkit, a checkout beside the repository (../bookkit).
+# Each job first fetches it at the commit book.config.ts pins and installs its
+# dependencies there, since the book's `npm ci` only links to it.
 name: check
 
 on:
@@ -18,6 +22,14 @@ jobs:
         with:
           node-version: 24
           cache: npm
+      - name: bookkit at the pinned commit
+        run: |
+          pin=$(sed -n 's/^ *bookkit: "\([0-9a-f]\{40\}\)".*/\1/p' book.config.ts)
+          test -n "$pin" || { echo "book.config.ts pins no full bookkit commit hash"; exit 1; }
+          git init -q ../bookkit
+          git -C ../bookkit fetch -q --depth 1 https://github.com/changkun/bookkit "$pin"
+          git -C ../bookkit checkout -q FETCH_HEAD
+          cd ../bookkit && npm ci --no-audit --no-fund
       - run: npm ci
       - name: Type check
         run: npx tsc --noEmit
@@ -37,6 +49,14 @@ jobs:
         with:
           node-version: 24
           cache: npm
+      - name: bookkit at the pinned commit
+        run: |
+          pin=$(sed -n 's/^ *bookkit: "\([0-9a-f]\{40\}\)".*/\1/p' book.config.ts)
+          test -n "$pin" || { echo "book.config.ts pins no full bookkit commit hash"; exit 1; }
+          git init -q ../bookkit
+          git -C ../bookkit fetch -q --depth 1 https://github.com/changkun/bookkit "$pin"
+          git -C ../bookkit checkout -q FETCH_HEAD
+          cd ../bookkit && npm ci --no-audit --no-fund
       - run: npm ci
       - name: Install Chromium
         run: npx playwright-core install --with-deps chromium
