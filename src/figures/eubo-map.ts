@@ -6,18 +6,18 @@
 // query. Click a cell to read how that pair's value splits into the two means
 // and the uncertainty of their difference.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { grid, linear } from "./lib/scale.ts";
+import { grid, linear } from "bookkit/figures/lib/scale.ts";
 import { fitPreference, kernel, pointIndex, predictPreference, type Duel, type X } from "./lib/gp.ts";
 import { expectedMax2 } from "./lib/acq.ts";
-import { parseDuels, validDuels, parseNumbers, validNumbers } from "./lib/params.ts";
-import { memo } from "./lib/random.ts";
+import { parseDuels, validDuels, parseNumbers, validNumbers } from "bookkit/figures/lib/params.ts";
+import { memo } from "bookkit/figures/lib/random.ts";
 import { running } from "./lib/objectives.ts";
 import { band, curve, frame, frameAxes } from "./lib/plot.ts";
 import { axis } from "./lib/axis.ts";
-import { fixed, tpl } from "./lib/format.ts";
+import { fixed, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

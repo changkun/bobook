@@ -1,10 +1,10 @@
 // Axes with gridlines and a titled quantity. Tick labels are written in data
 // units and thinned so they never collide at phone width.
 
-import { el, g, text } from "./svg.ts";
+import { el, g, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./theme.ts";
-import type { Scale } from "./scale.ts";
-import { tick as fmtTick } from "./format.ts";
+import type { Scale } from "bookkit/figures/lib/scale.ts";
+import { tick as fmtTick } from "bookkit/figures/lib/format.ts";
 
 export interface AxisOpts {
   scale: Scale;

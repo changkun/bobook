@@ -22,17 +22,17 @@
 // under both orders is a luxury of simulation, since a real experiment
 // randomizes people between orders and compares groups.
 
-import { defineFigure, tr, type Lang, type State } from "./types.ts";
-import { el, g, labelWidth, svg, text } from "./lib/svg.ts";
+import { defineFigure, tr, type Lang, type State } from "bookkit/figures/types.ts";
+import { el, g, labelWidth, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { grid, linear } from "./lib/scale.ts";
+import { grid, linear } from "bookkit/figures/lib/scale.ts";
 import { axis } from "./lib/axis.ts";
 import { fitPreference, kernel, pointIndex, predictPreference, type Duel, type PrefFit, type X } from "./lib/gp.ts";
 import { argmax, expectedMax2 } from "./lib/acq.ts";
-import { memo, rng } from "./lib/random.ts";
-import { Phi } from "./lib/stats.ts";
+import { memo, rng } from "bookkit/figures/lib/random.ts";
+import { Phi } from "bookkit/figures/lib/stats.ts";
 import { clip, curve, frame, legend } from "./lib/plot.ts";
-import { tpl } from "./lib/format.ts";
+import { tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

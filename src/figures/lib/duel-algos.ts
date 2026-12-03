@@ -20,7 +20,7 @@
 // (a, b) costs max_i z_i - (z_a + z_b) / 2. When a Condorcet winner exists,
 // max_i z_i = 1.
 
-import { normal, type Rng } from "./random.ts";
+import { normal, type Rng } from "bookkit/figures/lib/random.ts";
 
 export type Algo = "uniform" | "rucb" | "dts";
 

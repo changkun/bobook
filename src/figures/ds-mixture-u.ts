@@ -6,14 +6,14 @@
 // a design aimed at the population's peak gives each group, compared with
 // what each would choose for itself.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { grid } from "./lib/scale.ts";
-import { memo, rng, normal } from "./lib/random.ts";
-import { sigmoid } from "./lib/stats.ts";
+import { grid } from "bookkit/figures/lib/scale.ts";
+import { memo, rng, normal } from "bookkit/figures/lib/random.ts";
+import { sigmoid } from "bookkit/figures/lib/stats.ts";
 import { clip, curve, frame, frameAxes, legend, vline } from "./lib/plot.ts";
-import { fixed, pct, tpl } from "./lib/format.ts";
+import { fixed, pct, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

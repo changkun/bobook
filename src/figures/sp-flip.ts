@@ -9,13 +9,13 @@
 // Within-session repeats are treated as independent given δ, which ignores
 // memory of the first answer.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, labelWidth, linePath, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, labelWidth, linePath, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { grid, linear } from "./lib/scale.ts";
+import { grid, linear } from "bookkit/figures/lib/scale.ts";
 import { axis } from "./lib/axis.ts";
-import { Phi } from "./lib/stats.ts";
-import { fixed, tpl } from "./lib/format.ts";
+import { Phi } from "bookkit/figures/lib/stats.ts";
+import { fixed, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

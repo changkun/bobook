@@ -14,15 +14,15 @@
 // with `people` participants and `repeats` repeated pairs per lag and person
 // would measure: binomial counts with 95% Wilson intervals, from a seed.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, linePath, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, linePath, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { log as logScale, linear } from "./lib/scale.ts";
+import { log as logScale, linear } from "bookkit/figures/lib/scale.ts";
 import { axis } from "./lib/axis.ts";
-import { rng } from "./lib/random.ts";
-import { Phi, phi } from "./lib/stats.ts";
+import { rng } from "bookkit/figures/lib/random.ts";
+import { Phi, phi } from "bookkit/figures/lib/stats.ts";
 import { legend } from "./lib/plot.ts";
-import { tpl } from "./lib/format.ts";
+import { tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

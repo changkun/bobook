@@ -6,11 +6,11 @@
 // eight questions minutes apart, and memory of round 1, this is a
 // demonstration, not a measurement.
 
-import { defineFigure, type Lang, type State } from "./types.ts";
-import { el, g, labelWidth, svg, text } from "./lib/svg.ts";
+import { defineFigure, type Lang, type State } from "bookkit/figures/types.ts";
+import { el, g, labelWidth, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { rng } from "./lib/random.ts";
-import { tpl } from "./lib/format.ts";
+import { rng } from "bookkit/figures/lib/random.ts";
+import { tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

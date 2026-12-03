@@ -4,7 +4,7 @@
 // the most visible properties first, so a 3-parameter design is still easy
 // to judge and a 10-parameter one differs in many small ways.
 
-import { el, g } from "./svg.ts";
+import { el, g } from "bookkit/figures/lib/svg.ts";
 
 export const DESIGN_PARAMS = [
   "background hue", "corner roundness", "shape size", "saturation", "stripes",

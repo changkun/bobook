@@ -14,15 +14,15 @@
 // hash(seed, r, i, n) < mu_i, so every algorithm in a run faces the same
 // luck, and the comparison between them is not blurred by different draws.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { linear, log as logScale, type Scale } from "./lib/scale.ts";
+import { linear, log as logScale, type Scale } from "bookkit/figures/lib/scale.ts";
 import { axis } from "./lib/axis.ts";
 import type { Frame, Swatch } from "./lib/plot.ts";
-import { memo, normal, rng, type Rng } from "./lib/random.ts";
-import { fixed, tpl } from "./lib/format.ts";
-import { parseNumbers, validNumbers } from "./lib/params.ts";
+import { memo, normal, rng, type Rng } from "bookkit/figures/lib/random.ts";
+import { fixed, tpl } from "bookkit/figures/lib/format.ts";
+import { parseNumbers, validNumbers } from "bookkit/figures/lib/params.ts";
 
 const labels = {
   en: {

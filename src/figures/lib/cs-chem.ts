@@ -21,10 +21,10 @@
 // yields, expected improvement, and batches by the Kriging believer.
 
 import chem from "../data/cs-chem-arylation.json" with { type: "json" };
-import type { Lang } from "../types.ts";
-import { cholesky, cholSolve, logDetFromChol, solveLower, type Mat } from "./linalg.ts";
-import { Phi, phi } from "./stats.ts";
-import { rng } from "./random.ts";
+import type { Lang } from "bookkit/figures/types.ts";
+import { cholesky, cholSolve, logDetFromChol, solveLower, type Mat } from "bookkit/figures/lib/linalg.ts";
+import { Phi, phi } from "bookkit/figures/lib/stats.ts";
+import { rng } from "bookkit/figures/lib/random.ts";
 
 export const LIGANDS: string[] = chem.ligands;
 export const BASES: string[] = chem.bases;

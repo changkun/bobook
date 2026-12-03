@@ -11,14 +11,14 @@
 // for Matérn kernels (logarithmic factors ignored). Only the bottom panel is a
 // statement about the rates; the top panel's levels are illustrative.
 
-import { defineFigure, tr, type State } from "./types.ts";
-import { el, g, labelWidth, linePath, svg, text } from "./lib/svg.ts";
+import { defineFigure, tr, type State } from "bookkit/figures/types.ts";
+import { el, g, labelWidth, linePath, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { linear, log } from "./lib/scale.ts";
+import { linear, log } from "bookkit/figures/lib/scale.ts";
 import { axis } from "./lib/axis.ts";
 import { kernel, type KernelName } from "./lib/gp.ts";
-import { memo } from "./lib/random.ts";
-import { fixed, sig, tpl } from "./lib/format.ts";
+import { memo } from "bookkit/figures/lib/random.ts";
+import { fixed, sig, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

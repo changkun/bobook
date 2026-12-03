@@ -7,13 +7,13 @@
 // drawn too; its area is the constant Z = N(m1; m2, s1^2 + s2^2). Drag near
 // either input's peak to move its mean.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, linePath, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, linePath, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { clamp, grid } from "./lib/scale.ts";
-import { normalPdf } from "./lib/stats.ts";
+import { clamp, grid } from "bookkit/figures/lib/scale.ts";
+import { normalPdf } from "bookkit/figures/lib/stats.ts";
 import { clip, frame, frameAxes, hitArea, legend } from "./lib/plot.ts";
-import { fixed, tpl } from "./lib/format.ts";
+import { fixed, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

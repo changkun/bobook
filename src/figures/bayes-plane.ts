@@ -6,16 +6,16 @@
 // When every input lies on one line, the drawn planes still swing about that
 // line, because the data say nothing about the tilt across it.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, linePath, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, linePath, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { clamp, grid, linear } from "./lib/scale.ts";
-import { eig2 } from "./lib/linalg.ts";
-import { normals, rng } from "./lib/random.ts";
+import { clamp, grid, linear } from "bookkit/figures/lib/scale.ts";
+import { eig2 } from "bookkit/figures/lib/linalg.ts";
+import { normals, rng } from "bookkit/figures/lib/random.ts";
 import { blrPosterior, quad, sampleWeights } from "./lib/bayes-linear.ts";
-import { cubeEdges, project } from "./lib/nd.ts";
-import { fmtPoints, parsePoints, validPoints } from "./lib/params.ts";
-import { fixed, tpl } from "./lib/format.ts";
+import { cubeEdges, project } from "bookkit/figures/lib/nd.ts";
+import { fmtPoints, parsePoints, validPoints } from "bookkit/figures/lib/params.ts";
+import { fixed, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

@@ -6,17 +6,17 @@
 // utility answers instead, with probit noise, so the loop can be watched
 // against a known answer.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { grid, linear } from "./lib/scale.ts";
+import { grid, linear } from "bookkit/figures/lib/scale.ts";
 import { fitPreference, kernel, pointIndex, predictPreference, type Duel, type X } from "./lib/gp.ts";
 import { argmax, expectedMax2 } from "./lib/acq.ts";
-import { fmtDuels, parseDuels, validDuels } from "./lib/params.ts";
-import { memo, rng } from "./lib/random.ts";
-import { Phi } from "./lib/stats.ts";
+import { fmtDuels, parseDuels, validDuels } from "bookkit/figures/lib/params.ts";
+import { memo, rng } from "bookkit/figures/lib/random.ts";
+import { Phi } from "bookkit/figures/lib/stats.ts";
 import { band, curve, frame, frameAxes } from "./lib/plot.ts";
-import { tpl } from "./lib/format.ts";
+import { tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

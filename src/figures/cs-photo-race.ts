@@ -13,13 +13,13 @@
 // and the line slider, with the hidden favorite (and, if the taste drifts,
 // where the favorite started and where it ended).
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, linePath, bandPath, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, linePath, bandPath, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { linear } from "./lib/scale.ts";
+import { linear } from "bookkit/figures/lib/scale.ts";
 import { axis } from "./lib/axis.ts";
 import { legend } from "./lib/plot.ts";
-import { tpl } from "./lib/format.ts";
+import { tpl } from "bookkit/figures/lib/format.ts";
 import { KNOBS, knobText } from "./lib/cs-photo.ts";
 import { RACE } from "./lib/cs-photo-race-data.ts";
 

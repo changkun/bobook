@@ -30,7 +30,7 @@
 
 import { fit, fitPreference, kernel, pointIndex, predict, predictPreference, type Duel, type X } from "./gp.ts";
 import { argmax, expectedMax2 } from "./acq.ts";
-import { normal, rng, type Rng } from "./random.ts";
+import { normal, rng, type Rng } from "bookkit/figures/lib/random.ts";
 
 export type U = [number, number];
 

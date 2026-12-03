@@ -13,15 +13,15 @@
 // second-smallest Laplacian eigenvalue) of the comparison graph as edges are
 // added, for all four designs.
 
-import { defineFigure, tr, type State } from "./types.ts";
-import { el, g, labelWidth, svg, text } from "./lib/svg.ts";
+import { defineFigure, tr, type State } from "bookkit/figures/types.ts";
+import { el, g, labelWidth, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { linear } from "./lib/scale.ts";
+import { linear } from "bookkit/figures/lib/scale.ts";
 import { axis } from "./lib/axis.ts";
-import { cholesky, solveLower, symEigenvalues, zeros, type Mat } from "./lib/linalg.ts";
+import { cholesky, solveLower, symEigenvalues, zeros, type Mat } from "bookkit/figures/lib/linalg.ts";
 import { kernel } from "./lib/gp.ts";
-import { memo, rng } from "./lib/random.ts";
-import { fixed, tpl } from "./lib/format.ts";
+import { memo, rng } from "bookkit/figures/lib/random.ts";
+import { fixed, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

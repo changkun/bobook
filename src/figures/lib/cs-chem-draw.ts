@@ -5,10 +5,10 @@
 // chemists and the paper's 50 optimizer runs. Data and provenance:
 // lib/cs-chem.ts.
 
-import type { Lang } from "../types.ts";
-import { el, g, linePath, text } from "./svg.ts";
+import type { Lang } from "bookkit/figures/types.ts";
+import { el, g, linePath, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./theme.ts";
-import { linear, type Scale } from "./scale.ts";
+import { linear, type Scale } from "bookkit/figures/lib/scale.ts";
 import { axis } from "./axis.ts";
 import { BASES, BO_RANDOM, LIGANDS, PLAYERS, SOLVENTS, YIELD, bestSoFar, bestSoFarYields, parts, solventName } from "./cs-chem.ts";
 

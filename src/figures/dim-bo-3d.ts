@@ -6,18 +6,18 @@
 // band against the true function along that line. Below: the best value
 // found against the number of evaluations. The timeline steps the loop.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, linePath, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, linePath, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { grid, linear } from "./lib/scale.ts";
+import { grid, linear } from "bookkit/figures/lib/scale.ts";
 import { axis } from "./lib/axis.ts";
 import { fit, kernel, predict } from "./lib/gp.ts";
 import { argmax, ei } from "./lib/acq.ts";
-import { memo, rng } from "./lib/random.ts";
+import { memo, rng } from "bookkit/figures/lib/random.ts";
 import { hartmann3 } from "./lib/objectives.ts";
-import { candidates, cubeEdges, latinHypercube, project, type Pt } from "./lib/nd.ts";
+import { candidates, cubeEdges, latinHypercube, project, type Pt } from "bookkit/figures/lib/nd.ts";
 import { band } from "./lib/plot.ts";
-import { fixed, tpl } from "./lib/format.ts";
+import { fixed, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

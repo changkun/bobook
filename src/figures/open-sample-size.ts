@@ -12,13 +12,13 @@
 //   Phi( delta / sqrt(2 s^2 / n) - 1.96 ).
 // The figure plots that power against n and marks the n that reaches 80%.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, linePath, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, linePath, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { linear, log as logScale } from "./lib/scale.ts";
+import { linear, log as logScale } from "bookkit/figures/lib/scale.ts";
 import { axis } from "./lib/axis.ts";
-import { Phi } from "./lib/stats.ts";
-import { tpl } from "./lib/format.ts";
+import { Phi } from "bookkit/figures/lib/stats.ts";
+import { tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

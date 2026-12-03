@@ -7,10 +7,10 @@
 // satisfied (the paper's lab numbers are not split by where a sequence
 // stopped). The control changes only the denominator of the field percentage.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, labelWidth, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, labelWidth, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { tpl } from "./lib/format.ts";
+import { tpl } from "bookkit/figures/lib/format.ts";
 
 const FIELD = { total: 549, stopped: 415, asked: 134, satisfied: 16 };
 const LAB = { total: 200, satisfied: 97 };

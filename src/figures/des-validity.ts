@@ -20,10 +20,10 @@
 // the share of predicted take-ups that are real follows from the rounded
 // counts.
 
-import { defineFigure, type Lang, type State } from "./types.ts";
-import { el, svg, text } from "./lib/svg.ts";
+import { defineFigure, type Lang, type State } from "bookkit/figures/types.ts";
+import { el, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { fixed, pct, tpl } from "./lib/format.ts";
+import { fixed, pct, tpl } from "bookkit/figures/lib/format.ts";
 
 const SOURCES = {
   quaife: { sens: 0.88, spec: 0.34, auc: 0.6, k: 6, cite: "Quaife et al. 2018", citeZh: "Quaife 等人（2018）" },

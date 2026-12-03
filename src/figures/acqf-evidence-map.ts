@@ -10,11 +10,11 @@
 // noise, so they cannot simply be pooled; the Thompson sampling view shows the
 // dimension dependence most clearly.
 
-import { defineFigure, type Lang, type State } from "./types.ts";
-import { el, g, labelWidth, svg, text } from "./lib/svg.ts";
+import { defineFigure, type Lang, type State } from "bookkit/figures/types.ts";
+import { el, g, labelWidth, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { log } from "./lib/scale.ts";
-import { tpl } from "./lib/format.ts";
+import { log } from "bookkit/figures/lib/scale.ts";
+import { tpl } from "bookkit/figures/lib/format.ts";
 
 type Verdict = "good" | "mixed" | "bad";
 

@@ -15,19 +15,19 @@
 // variance 0.45, constant mean equal to the data average, near-exact
 // observations, and the margin xi = 0.01 for PI and EI by default.
 
-import { defineFigure, tr, type Lang, type State } from "./types.ts";
-import { el, g, svg, text } from "./lib/svg.ts";
+import { defineFigure, tr, type Lang, type State } from "bookkit/figures/types.ts";
+import { el, g, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { grid, linear } from "./lib/scale.ts";
+import { grid, linear } from "bookkit/figures/lib/scale.ts";
 import { fit, kernel, predict } from "./lib/gp.ts";
 import { argmax, ei, pi, ucb } from "./lib/acq.ts";
-import { memo, rng } from "./lib/random.ts";
+import { memo, rng } from "bookkit/figures/lib/random.ts";
 import { running } from "./lib/objectives.ts";
 import { drawMaxima, knowledgeGradient, mes } from "./lib/acq-lookahead.ts";
-import { fmtNumbers, parseNumbers, validNumbers } from "./lib/params.ts";
+import { fmtNumbers, parseNumbers, validNumbers } from "bookkit/figures/lib/params.ts";
 import { band, clip, curve, dots, frame, frameAxes, hitArea, legend, type Frame } from "./lib/plot.ts";
 import { axis } from "./lib/axis.ts";
-import { fixed, tpl } from "./lib/format.ts";
+import { fixed, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

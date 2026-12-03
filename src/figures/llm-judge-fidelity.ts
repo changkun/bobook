@@ -11,11 +11,11 @@
 // ranked best in 33.8% (ranking only), 44.9% (conversing), and 24.1% (people)
 // of trials; the one in the fourth position in 15.0%, 7.2%, and 28.6%.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, labelWidth, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, labelWidth, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { linear } from "./lib/scale.ts";
-import { tpl } from "./lib/format.ts";
+import { linear } from "bookkit/figures/lib/scale.ts";
+import { tpl } from "bookkit/figures/lib/format.ts";
 
 const AGG = { lo: 0.98, hi: 0.99 };
 const TAU = { rank: 0.22, converse: 0.11 };

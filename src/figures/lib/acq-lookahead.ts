@@ -5,10 +5,10 @@
 // max-value entropy search need. Used by the acquisition-functions chapter's
 // figures; the closed-form PI, EI, and UCB stay in acq.ts.
 
-import { Phi, phi, logPhi, millsInv } from "./stats.ts";
+import { Phi, phi, logPhi, millsInv } from "bookkit/figures/lib/stats.ts";
 import { samplePosterior, type Posterior } from "./gp.ts";
 import { argmax } from "./acq.ts";
-import type { Rng } from "./random.ts";
+import type { Rng } from "bookkit/figures/lib/random.ts";
 
 // E[max_j (a_j + b_j Z)] for Z ~ N(0, 1), exactly. The maximum of the lines
 // a_j + b_j z is piecewise linear in z; sort the lines by slope, keep those on

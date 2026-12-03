@@ -14,17 +14,17 @@
 // The amplitude is fixed at sigma_f = 1, as in Rasmussen and Williams (2006),
 // figures 5.4 and 5.5; the preset data are standardized to match.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { grid, linear } from "./lib/scale.ts";
+import { grid, linear } from "bookkit/figures/lib/scale.ts";
 import { axis } from "./lib/axis.ts";
 import { fit, kernel, predict } from "./lib/gp.ts";
-import { cholesky, cholSolve, logDetFromChol, spdInverse } from "./lib/linalg.ts";
-import { fmtPoints, parsePoints, validPoints } from "./lib/params.ts";
-import { memo } from "./lib/random.ts";
+import { cholesky, cholSolve, logDetFromChol, spdInverse } from "bookkit/figures/lib/linalg.ts";
+import { fmtPoints, parsePoints, validPoints } from "bookkit/figures/lib/params.ts";
+import { memo } from "bookkit/figures/lib/random.ts";
 import { band, clip, curve, dots, frame, frameAxes, hitArea, legend } from "./lib/plot.ts";
-import { fixed, sig, tpl } from "./lib/format.ts";
+import { fixed, sig, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

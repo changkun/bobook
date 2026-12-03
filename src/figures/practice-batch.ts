@@ -10,18 +10,18 @@
 // Carlo with fixed base samples, so batches from different rules can be
 // compared on the same footing. "Evaluate the batch" adds the q outcomes.
 
-import { defineFigure, tr, type State } from "./types.ts";
-import { el, g, svg, text } from "./lib/svg.ts";
+import { defineFigure, tr, type State } from "bookkit/figures/types.ts";
+import { el, g, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { grid } from "./lib/scale.ts";
+import { grid } from "bookkit/figures/lib/scale.ts";
 import { fit, kernel, predict, samplePosterior } from "./lib/gp.ts";
 import { argmax, ei } from "./lib/acq.ts";
-import { cholesky } from "./lib/linalg.ts";
-import { memo, normals, rng } from "./lib/random.ts";
+import { cholesky } from "bookkit/figures/lib/linalg.ts";
+import { memo, normals, rng } from "bookkit/figures/lib/random.ts";
 import { running } from "./lib/objectives.ts";
 import { band, clip, curve, dots, frame, frameAxes, legend } from "./lib/plot.ts";
-import { fmtPoints, parsePoints, validPoints } from "./lib/params.ts";
-import { fixed, tpl } from "./lib/format.ts";
+import { fmtPoints, parsePoints, validPoints } from "bookkit/figures/lib/params.ts";
+import { fixed, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

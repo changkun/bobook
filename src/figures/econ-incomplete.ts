@@ -23,13 +23,13 @@
 // that each flat is best; the incomplete model reports the probability that
 // each flat is not beaten by another under every admissible weight.
 
-import { defineFigure, type Lang, type State } from "./types.ts";
-import { el, g, labelWidth, svg, text } from "./lib/svg.ts";
+import { defineFigure, type Lang, type State } from "bookkit/figures/types.ts";
+import { el, g, labelWidth, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { grid, linear } from "./lib/scale.ts";
-import { Phi } from "./lib/stats.ts";
-import { memo, rng, normal } from "./lib/random.ts";
-import { fixed, tpl } from "./lib/format.ts";
+import { grid, linear } from "bookkit/figures/lib/scale.ts";
+import { Phi } from "bookkit/figures/lib/stats.ts";
+import { memo, rng, normal } from "bookkit/figures/lib/random.ts";
+import { fixed, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

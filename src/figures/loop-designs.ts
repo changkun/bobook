@@ -8,13 +8,13 @@
 // clump and leave gaps, and the stratified designs put exactly one point in
 // every bin.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { linear } from "./lib/scale.ts";
-import { rng } from "./lib/random.ts";
+import { linear } from "bookkit/figures/lib/scale.ts";
+import { rng } from "bookkit/figures/lib/random.ts";
 import { axis } from "./lib/axis.ts";
-import { fixed, tpl } from "./lib/format.ts";
+import { fixed, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

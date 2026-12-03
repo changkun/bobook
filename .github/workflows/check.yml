@@ -43,4 +43,4 @@ jobs:
       - name: Build
         run: npm run build
       - name: Load every page and report problems
-        run: node tools/shots.ts --all
+        run: node node_modules/bookkit/bin/bookkit.ts shots --all

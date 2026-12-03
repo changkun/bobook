@@ -20,16 +20,16 @@
 // the bottom panel averages the regret of the incumbent over 24 simulated
 // people for all three interfaces.
 
-import { defineFigure, tr, type Lang, type State } from "./types.ts";
-import { el, g, labelWidth, svg, text } from "./lib/svg.ts";
+import { defineFigure, tr, type Lang, type State } from "bookkit/figures/types.ts";
+import { el, g, labelWidth, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { grid, linear } from "./lib/scale.ts";
+import { grid, linear } from "bookkit/figures/lib/scale.ts";
 import { axis } from "./lib/axis.ts";
-import { cholesky, cholSolve, spdInverse } from "./lib/linalg.ts";
-import { memo, rng } from "./lib/random.ts";
-import { sigmoid } from "./lib/stats.ts";
+import { cholesky, cholSolve, spdInverse } from "bookkit/figures/lib/linalg.ts";
+import { memo, rng } from "bookkit/figures/lib/random.ts";
+import { sigmoid } from "bookkit/figures/lib/stats.ts";
 import { band, clip, curve, frame, frameAxes } from "./lib/plot.ts";
-import { fixed, tpl } from "./lib/format.ts";
+import { fixed, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

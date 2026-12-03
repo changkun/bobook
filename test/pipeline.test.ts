@@ -3,11 +3,11 @@
 
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { createMarkdown, newEnv, type Label } from "../src/pipeline/markdown.ts";
-import { parseBib, people } from "../src/pipeline/bib.ts";
-import { citeLabels, type Bib } from "../src/pipeline/cite.ts";
-import { tightenCjkSpaces } from "../src/pipeline/cjk.ts";
-import { loadFigures } from "../src/figures/registry.ts";
+import { createMarkdown, newEnv, type Label } from "bookkit/pipeline/markdown.ts";
+import { parseBib, people } from "bookkit/pipeline/bib.ts";
+import { citeLabels, type Bib } from "bookkit/pipeline/cite.ts";
+import { tightenCjkSpaces } from "bookkit/pipeline/cjk.ts";
+import { loadFigures } from "bookkit/figures/registry.ts";
 
 const bibSrc = `
 @article{chu2005preference,
@@ -128,7 +128,7 @@ test("unresolved cross-references are errors", () => {
 });
 
 test("el() merges fill, stroke, and a caller's style into one style attribute", async () => {
-  const { el } = await import("../src/figures/lib/svg.ts");
+  const { el } = await import("bookkit/figures/lib/svg.ts");
   const out = el("rect", { x: 1, fill: "red", style: "cursor:pointer" });
   assert.equal(out.match(/style=/g)!.length, 1);
   assert.match(out, /style="fill:red;cursor:pointer"/);

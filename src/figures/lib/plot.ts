@@ -4,9 +4,9 @@
 // the frame in one place keeps the margins, colors, and roles identical in
 // every chapter, so the reader learns the picture once.
 
-import { bandPath, el, g, labelWidth, linePath, text } from "./svg.ts";
+import { bandPath, el, g, labelWidth, linePath, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./theme.ts";
-import { linear, type Scale } from "./scale.ts";
+import { linear, type Scale } from "bookkit/figures/lib/scale.ts";
 import { axis } from "./axis.ts";
 
 export interface Frame {

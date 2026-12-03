@@ -9,12 +9,12 @@
 // the same update, with a Beta prior, is the beta-binomial model of the
 // Bayesian inference chapter.
 
-import { defineFigure, tr, type State } from "./types.ts";
-import { el, g, labelWidth, svg, text } from "./lib/svg.ts";
+import { defineFigure, tr, type State } from "bookkit/figures/types.ts";
+import { el, g, labelWidth, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { linear, type Scale } from "./lib/scale.ts";
-import { rng } from "./lib/random.ts";
-import { fixed, tpl } from "./lib/format.ts";
+import { linear, type Scale } from "bookkit/figures/lib/scale.ts";
+import { rng } from "bookkit/figures/lib/random.ts";
+import { fixed, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

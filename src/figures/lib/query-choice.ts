@@ -16,7 +16,7 @@
 // one-hot draw from p, which is positive semidefinite but not diagonal.
 
 import { gram, cross, type Kernel, type X } from "./gp.ts";
-import { zeros, type Mat, type Vec } from "./linalg.ts";
+import { zeros, type Mat, type Vec } from "bookkit/figures/lib/linalg.ts";
 
 export interface Choice { chosen: number; set: number[] } // indices into the point list; set includes chosen
 

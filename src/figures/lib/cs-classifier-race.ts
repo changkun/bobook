@@ -22,7 +22,7 @@
 import svm from "../data/cs-classifier-svm.json" with { type: "json" };
 import { fit, kernel, predict, type GPFit } from "./gp.ts";
 import { argmax, ei } from "./acq.ts";
-import { rng } from "./random.ts";
+import { rng } from "bookkit/figures/lib/random.ts";
 
 export const LOG2C: number[] = svm.log2C;
 export const LOG2G: number[] = svm.log2G;

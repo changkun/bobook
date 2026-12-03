@@ -20,14 +20,14 @@ dev:
 
 check: build
 	@node tools/zh-check.ts > /dev/null || { node tools/zh-check.ts | grep -v '^✓'; exit 1; }
-	node tools/shots.ts --all
+	node node_modules/bookkit/bin/bookkit.ts shots --all
 
 deploy: check
 	rsync -az --delete _site/ $(HOST):$(DEST)
 	@echo "published to https://changkun.de/bobook/"
 
 preview:
-	node src/build.ts --lenient
+	node node_modules/bookkit/bin/bookkit.ts build --lenient
 	rsync -az --delete _site/ $(HOST):$(DEST)
 	@echo "preview published to https://changkun.de/bobook/"
 

@@ -7,17 +7,17 @@
 // comparisons a model needs as the number of parameters grows. In the
 // simulated mode a hidden utility answers, so the guess can be scored.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, linePath, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, linePath, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { grid, linear } from "./lib/scale.ts";
+import { grid, linear } from "bookkit/figures/lib/scale.ts";
 import { axis } from "./lib/axis.ts";
 import { predictPreference } from "./lib/gp.ts";
-import { memo } from "./lib/random.ts";
+import { memo } from "bookkit/figures/lib/random.ts";
 import { DESIGN_PARAMS, designCard } from "./lib/design-card.ts";
 import { hidden, normRegret, simulatedAnswer, step } from "./lib/oracle-nd.ts";
 import { legend } from "./lib/plot.ts";
-import { fixed, tpl } from "./lib/format.ts";
+import { fixed, tpl } from "bookkit/figures/lib/format.ts";
 import data from "./data/dim-oracle-nd.json" with { type: "json" };
 
 const Q = data.quartiles as unknown as Record<string, Record<string, number[][]>>;

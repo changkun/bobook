@@ -14,12 +14,12 @@
 // answers out of n comparisons that all carried the manipulation, with the
 // same arithmetic on the interval ends. No other data.
 
-import { defineFigure, type Lang, type State } from "./types.ts";
-import { el, g, labelWidth, svg, text } from "./lib/svg.ts";
+import { defineFigure, type Lang, type State } from "bookkit/figures/types.ts";
+import { el, g, labelWidth, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { linear } from "./lib/scale.ts";
+import { linear } from "bookkit/figures/lib/scale.ts";
 import { axis } from "./lib/axis.ts";
-import { fixed, tpl } from "./lib/format.ts";
+import { fixed, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

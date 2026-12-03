@@ -15,15 +15,15 @@
 // so the model's three-option record is the same approximation the method
 // makes with real answers.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { clamp, linear } from "./lib/scale.ts";
+import { clamp, linear } from "bookkit/figures/lib/scale.ts";
 import { kernel, pointIndex, type X } from "./lib/gp.ts";
 import { fitChoice, predictChoice, type Choice } from "./lib/query-choice.ts";
 import { argmax, ei } from "./lib/acq.ts";
-import { memo, rng } from "./lib/random.ts";
-import { tpl } from "./lib/format.ts";
+import { memo, rng } from "bookkit/figures/lib/random.ts";
+import { tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

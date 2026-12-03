@@ -11,15 +11,15 @@
 // features without replacing the earlier ones, and switching kernels reuses
 // the same underlying normal draws.
 
-import { defineFigure, tr, type State } from "./types.ts";
-import { el, g, linePath, svg, text } from "./lib/svg.ts";
+import { defineFigure, tr, type State } from "bookkit/figures/types.ts";
+import { el, g, linePath, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { linear, log } from "./lib/scale.ts";
+import { linear, log } from "bookkit/figures/lib/scale.ts";
 import { axis } from "./lib/axis.ts";
 import { kernel, samplePrior, type KernelName } from "./lib/gp.ts";
-import { memo, normals, rng } from "./lib/random.ts";
+import { memo, normals, rng } from "bookkit/figures/lib/random.ts";
 import { clip, curve, frame, frameAxes, legend } from "./lib/plot.ts";
-import { fixed, sig, tpl } from "./lib/format.ts";
+import { fixed, sig, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

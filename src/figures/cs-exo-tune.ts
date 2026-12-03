@@ -13,13 +13,13 @@
 // every final setting at the end of the session and, for a novice, once the
 // walker has fully adapted.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, linePath, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, linePath, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { linear } from "./lib/scale.ts";
-import { memo } from "./lib/random.ts";
-import { fmtPoints, parsePoints, validPoints } from "./lib/params.ts";
-import { tpl } from "./lib/format.ts";
+import { linear } from "bookkit/figures/lib/scale.ts";
+import { memo } from "bookkit/figures/lib/random.ts";
+import { fmtPoints, parsePoints, validPoints } from "bookkit/figures/lib/params.ts";
+import { tpl } from "bookkit/figures/lib/format.ts";
 import {
   G, GENERIC, GRID, MIN_PER_FEEL, MIN_PER_METABOLIC, MIN_PER_PAIR, PEAK_TIME, feel, runBO, runCMA, runPBO, runSelf, walker,
   type Feel, type Run, type U,

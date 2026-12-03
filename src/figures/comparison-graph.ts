@@ -9,14 +9,14 @@
 // offset between two groups of inputs that were never compared, which only
 // the prior can fill in.
 
-import { defineFigure, tr, type State } from "./types.ts";
-import { el, g, svg, text } from "./lib/svg.ts";
+import { defineFigure, tr, type State } from "bookkit/figures/types.ts";
+import { el, g, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, CATEGORICAL, TYPE } from "./lib/theme.ts";
-import { grid, linear } from "./lib/scale.ts";
+import { grid, linear } from "bookkit/figures/lib/scale.ts";
 import { axis } from "./lib/axis.ts";
-import { symEigenvalues, zeros } from "./lib/linalg.ts";
-import { memo, rng } from "./lib/random.ts";
-import { tpl } from "./lib/format.ts";
+import { symEigenvalues, zeros } from "bookkit/figures/lib/linalg.ts";
+import { memo, rng } from "bookkit/figures/lib/random.ts";
+import { tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

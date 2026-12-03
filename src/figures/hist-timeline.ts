@@ -10,10 +10,10 @@
 // the decade. Within a year, positions are spread for legibility and are not
 // dates.
 
-import { defineFigure, tr, type Lang, type State, type Text } from "./types.ts";
-import { el, g, labelWidth, svg, text } from "./lib/svg.ts";
+import { defineFigure, tr, type Lang, type State, type Text } from "bookkit/figures/types.ts";
+import { el, g, labelWidth, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { tpl } from "./lib/format.ts";
+import { tpl } from "bookkit/figures/lib/format.ts";
 
 type Lane = "model" | "query" | "theory" | "people" | "software" | "field";
 type Kind = "paper" | "preprint" | "software";

@@ -6,7 +6,7 @@
 // motion requested, the still image (assets/cover-art.svg) stays.
 
 import { coverArt, DEFAULT_COVER, nextQuery, objective, type CoverState } from "../cover.ts";
-import { rng } from "../figures/lib/random.ts";
+import { rng } from "bookkit/figures/lib/random.ts";
 
 const STEP_MS = 2600; // between questions
 const HOLD_MS = 5000; // pause before starting over

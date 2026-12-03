@@ -10,13 +10,13 @@
 // the share a purely transitive person (kappa = 0) produces with the same n,
 // averaged over 200 simulated sessions.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { linear } from "./lib/scale.ts";
-import { memo, rng } from "./lib/random.ts";
-import { sigmoid } from "./lib/stats.ts";
-import { fixed, pct, tpl } from "./lib/format.ts";
+import { linear } from "bookkit/figures/lib/scale.ts";
+import { memo, rng } from "bookkit/figures/lib/random.ts";
+import { sigmoid } from "bookkit/figures/lib/stats.ts";
+import { fixed, pct, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

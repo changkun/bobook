@@ -20,15 +20,15 @@
 // budget is spent (or "Skip to the race"), the timeline replays the three
 // strategies, evaluation by evaluation, beside the reader's own sequence.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, labelWidth, linePath, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, labelWidth, linePath, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { linear } from "./lib/scale.ts";
+import { linear } from "bookkit/figures/lib/scale.ts";
 import { axis } from "./lib/axis.ts";
-import { memo } from "./lib/random.ts";
-import { fmtPoints, parsePoints, validPoints } from "./lib/params.ts";
+import { memo } from "bookkit/figures/lib/random.ts";
+import { fmtPoints, parsePoints, validPoints } from "bookkit/figures/lib/params.ts";
 import { hitArea, type Frame } from "./lib/plot.ts";
-import { tpl } from "./lib/format.ts";
+import { tpl } from "bookkit/figures/lib/format.ts";
 import {
   BEST, BEST_CELL, LOG2C, LOG2G, MEAN, NC, NG, NIMG, N_INIT, WORST,
   boRun, cellOf, gridRun, ijOf, model, modelError, nextCell, randomRun, readerRun, type Run,

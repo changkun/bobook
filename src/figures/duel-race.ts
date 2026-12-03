@@ -9,15 +9,15 @@
 // Colors follow regret-bandits: optimism (UCB, RUCB) orange, Thompson
 // sampling green.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { linear } from "./lib/scale.ts";
+import { linear } from "bookkit/figures/lib/scale.ts";
 import { axis } from "./lib/axis.ts";
 import { ARMS, concepts, scenario } from "./lib/duel-matrix.ts";
 import { race, type Algo } from "./lib/duel-algos.ts";
-import { memo, rng } from "./lib/random.ts";
-import { tpl } from "./lib/format.ts";
+import { memo, rng } from "bookkit/figures/lib/random.ts";
+import { tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

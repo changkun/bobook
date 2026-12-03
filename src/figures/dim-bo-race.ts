@@ -11,15 +11,15 @@
 //      run: short means "this input matters", long means "ignored".
 // The timeline replays the evaluations.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, linePath, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, linePath, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { linear, log } from "./lib/scale.ts";
+import { linear, log } from "bookkit/figures/lib/scale.ts";
 import { axis } from "./lib/axis.ts";
 import { legend } from "./lib/plot.ts";
-import { parallel } from "./lib/nd.ts";
+import { parallel } from "bookkit/figures/lib/nd.ts";
 import { hartmann6 } from "./lib/objectives.ts";
-import { fixed, sig, tpl } from "./lib/format.ts";
+import { fixed, sig, tpl } from "bookkit/figures/lib/format.ts";
 import data from "./data/dim-bo-race.json" with { type: "json" };
 
 interface Run { regret: number[][]; points: number[][]; values: number[]; lengthscales?: number[] }

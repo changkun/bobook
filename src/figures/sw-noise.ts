@@ -15,13 +15,13 @@
 // Exercise exr-sw-flip computes the probit case by hand (σ ≈ 0.055 for
 // Δ₀ = 0.1, ε = 10%).
 
-import { defineFigure, type State } from "./types.ts";
-import { el, labelWidth, linePath, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, labelWidth, linePath, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { grid, linear, log } from "./lib/scale.ts";
+import { grid, linear, log } from "bookkit/figures/lib/scale.ts";
 import { axis } from "./lib/axis.ts";
-import { Phi, PhiInv, sigmoid } from "./lib/stats.ts";
-import { fixed, tpl } from "./lib/format.ts";
+import { Phi, PhiInv, sigmoid } from "bookkit/figures/lib/stats.ts";
+import { fixed, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

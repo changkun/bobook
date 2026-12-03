@@ -8,13 +8,13 @@
 // with uncertainty while PI shrinks with it once the mean is above the
 // incumbent.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { grid, linear } from "./lib/scale.ts";
+import { grid, linear } from "bookkit/figures/lib/scale.ts";
 import { axis } from "./lib/axis.ts";
-import { Phi, phi } from "./lib/stats.ts";
-import { fixed, tpl } from "./lib/format.ts";
+import { Phi, phi } from "bookkit/figures/lib/stats.ts";
+import { fixed, tpl } from "bookkit/figures/lib/format.ts";
 import { legend, type Frame } from "./lib/plot.ts";
 
 const labels = {

@@ -13,7 +13,7 @@
 
 import { fit, kernel, predict, samplePosterior } from "./figures/lib/gp.ts";
 import { argmax, ei } from "./figures/lib/acq.ts";
-import { rng } from "./figures/lib/random.ts";
+import { rng } from "bookkit/figures/lib/random.ts";
 import { running } from "./figures/lib/objectives.ts";
 
 const W = 400, H = 600;

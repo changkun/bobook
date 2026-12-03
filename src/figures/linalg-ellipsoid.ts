@@ -9,15 +9,15 @@
 // factorization fails. Optional samples x = L z show the Cholesky factor
 // turning independent normal draws into correlated ones.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, labelWidth, linePath, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, labelWidth, linePath, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { clamp, linear } from "./lib/scale.ts";
-import { cubeEdges, project } from "./lib/nd.ts";
-import { eig2 } from "./lib/linalg.ts";
-import { choleskyStrict, symEig } from "./lib/linalg-eigen.ts";
-import { memo, normals, rng } from "./lib/random.ts";
-import { fixed, tpl } from "./lib/format.ts";
+import { clamp, linear } from "bookkit/figures/lib/scale.ts";
+import { cubeEdges, project } from "bookkit/figures/lib/nd.ts";
+import { eig2 } from "bookkit/figures/lib/linalg.ts";
+import { choleskyStrict, symEig } from "bookkit/figures/lib/linalg-eigen.ts";
+import { memo, normals, rng } from "bookkit/figures/lib/random.ts";
+import { fixed, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

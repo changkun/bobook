@@ -4,15 +4,15 @@
 // paths; the strip below shows the posterior standard deviation, which
 // collapses at observed inputs and recovers over about one lengthscale.
 
-import { defineFigure, tr, type State } from "./types.ts";
-import { el, g, svg, text } from "./lib/svg.ts";
+import { defineFigure, tr, type State } from "bookkit/figures/types.ts";
+import { el, g, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { grid } from "./lib/scale.ts";
+import { grid } from "bookkit/figures/lib/scale.ts";
 import { fit, kernel, predict, samplePosterior, type KernelName } from "./lib/gp.ts";
-import { fmtPoints, parsePoints, validPoints } from "./lib/params.ts";
-import { rng } from "./lib/random.ts";
+import { fmtPoints, parsePoints, validPoints } from "bookkit/figures/lib/params.ts";
+import { rng } from "bookkit/figures/lib/random.ts";
 import { band, clip, curve, dots, frame, frameAxes, hitArea, legend } from "./lib/plot.ts";
-import { sig, tpl } from "./lib/format.ts";
+import { sig, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

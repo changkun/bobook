@@ -9,8 +9,8 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
-import { loadFigures } from "../src/figures/registry.ts";
-import { defaults } from "../src/figures/lib/params.ts";
+import { loadFigures } from "bookkit/figures/registry.ts";
+import { defaults } from "bookkit/figures/lib/params.ts";
 
 const FILE = "test/snapshots/describe.json";
 const figures = await loadFigures();

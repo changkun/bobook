@@ -14,11 +14,11 @@
 // The optimizer (lib/cs-chem.ts) is a simplified re-implementation, not the
 // paper's code; tools/figure-data/cs-chem-race.ts compares the two.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, labelWidth, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, labelWidth, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { memo } from "./lib/random.ts";
-import { tpl } from "./lib/format.ts";
+import { memo } from "bookkit/figures/lib/random.ts";
+import { tpl } from "bookkit/figures/lib/format.ts";
 import { YIELD, bestSoFar, boRun, describeReaction, randomPicks, type Encoding, type Init } from "./lib/cs-chem.ts";
 import { cellCenter, curveFrame, humanMean, mapGeom, mapFooter, mapLabels, references, stepLine, yieldMap } from "./lib/cs-chem-draw.ts";
 

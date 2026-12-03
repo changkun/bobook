@@ -7,17 +7,17 @@
 // of the same color. The readout gives the posterior mean line and the log
 // evidence of the data, which peaks at an intermediate prior width.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, linePath, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, linePath, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { clamp, grid, linear } from "./lib/scale.ts";
+import { clamp, grid, linear } from "bookkit/figures/lib/scale.ts";
 import { axis } from "./lib/axis.ts";
-import { cholesky } from "./lib/linalg.ts";
-import { rng } from "./lib/random.ts";
+import { cholesky } from "bookkit/figures/lib/linalg.ts";
+import { rng } from "bookkit/figures/lib/random.ts";
 import { blrPosterior, quad, sampleWeights } from "./lib/bayes-linear.ts";
-import { fmtPoints, parsePoints, validPoints } from "./lib/params.ts";
+import { fmtPoints, parsePoints, validPoints } from "bookkit/figures/lib/params.ts";
 import { band, clip, curve, dots, frame, frameAxes, hitArea, legend } from "./lib/plot.ts";
-import { fixed, sig, tpl } from "./lib/format.ts";
+import { fixed, sig, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

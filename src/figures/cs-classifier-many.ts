@@ -17,13 +17,13 @@
 // Machine Learning Repository, doi:10.24432/C53G6X, CC BY 4.0); the model is
 // scikit-learn's HistGradientBoostingClassifier.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, labelWidth, linePath, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, labelWidth, linePath, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { linear } from "./lib/scale.ts";
+import { linear } from "bookkit/figures/lib/scale.ts";
 import { axis } from "./lib/axis.ts";
-import { parallel } from "./lib/nd.ts";
-import { tpl } from "./lib/format.ts";
+import { parallel } from "bookkit/figures/lib/nd.ts";
+import { tpl } from "bookkit/figures/lib/format.ts";
 import gbm from "./data/cs-classifier-gbm.json" with { type: "json" };
 
 const D = 7;

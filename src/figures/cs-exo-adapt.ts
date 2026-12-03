@@ -7,13 +7,13 @@
 // walker will have once fully adapted. Everything is simulated; the walker is
 // calibrated to published numbers (see lib/cs-exo.ts).
 
-import { defineFigure, type State } from "./types.ts";
-import { bandPath, el, g, linePath, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { bandPath, el, g, linePath, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { linear } from "./lib/scale.ts";
+import { linear } from "bookkit/figures/lib/scale.ts";
 import { axis } from "./lib/axis.ts";
 import { legend, type Swatch } from "./lib/plot.ts";
-import { tpl } from "./lib/format.ts";
+import { tpl } from "bookkit/figures/lib/format.ts";
 import { EXO_RACE } from "./lib/cs-exo-race-data.ts";
 
 const labels = {

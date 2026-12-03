@@ -7,13 +7,13 @@
 // mean. The readout writes the posterior mean as a weighted average of the
 // prior mean and the observed fraction of heads.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, linePath, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, linePath, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { grid } from "./lib/scale.ts";
-import { betaPdf } from "./lib/stats.ts";
+import { grid } from "bookkit/figures/lib/scale.ts";
+import { betaPdf } from "bookkit/figures/lib/stats.ts";
 import { clip, frame, frameAxes, legend } from "./lib/plot.ts";
-import { fixed, sig, tpl } from "./lib/format.ts";
+import { fixed, sig, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

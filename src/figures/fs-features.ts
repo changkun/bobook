@@ -10,14 +10,14 @@
 // Centers are evenly spaced on [-3s, 1 + 3s], spacing Δ, and the weight
 // variance is Δ / (s sqrt(pi)), which makes the limit amplitude exactly 1.
 
-import { defineFigure, type State } from "./types.ts";
-import { bandPath, el, g, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { bandPath, el, g, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { grid } from "./lib/scale.ts";
+import { grid } from "bookkit/figures/lib/scale.ts";
 import { kernel, samplePrior } from "./lib/gp.ts";
-import { memo, normals, rng } from "./lib/random.ts";
+import { memo, normals, rng } from "bookkit/figures/lib/random.ts";
 import { band, clip, curve, frame, frameAxes, hitArea, legend } from "./lib/plot.ts";
-import { sig, tpl } from "./lib/format.ts";
+import { sig, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

@@ -9,11 +9,11 @@
 //   .cache/venv-cases/bin/python tools/figure-data/cs-chem-arylation.py
 // from github.com/b-shields/edbo and github.com/b-shields/EvML (MIT License).
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, labelWidth, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, labelWidth, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { tpl } from "./lib/format.ts";
-import { fmtNumbers, parseNumbers, validNumbers } from "./lib/params.ts";
+import { tpl } from "bookkit/figures/lib/format.ts";
+import { fmtNumbers, parseNumbers, validNumbers } from "bookkit/figures/lib/params.ts";
 import { BASES, CONC, LIGANDS, SOLVENTS, TEMP, YIELD, bestSoFar, describeReaction, parts, reaction, solventName } from "./lib/cs-chem.ts";
 import { HUMAN_CURVES, cellAt, cellCenter, curveFrame, hitMap, mapFooter, mapGeom, mapLabels, references, rowCol, stepLine, yieldMap } from "./lib/cs-chem-draw.ts";
 

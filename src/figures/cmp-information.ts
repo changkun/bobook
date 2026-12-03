@@ -6,13 +6,13 @@
 // The top panel shows the belief against the choice curve; the bottom panel
 // shows the two entropies and their gap as the belief's mean moves.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, labelWidth, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, labelWidth, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { grid } from "./lib/scale.ts";
-import { Phi, phi } from "./lib/stats.ts";
+import { grid } from "bookkit/figures/lib/scale.ts";
+import { Phi, phi } from "bookkit/figures/lib/stats.ts";
 import { band, clip, curve, frame, frameAxes } from "./lib/plot.ts";
-import { fixed, tpl } from "./lib/format.ts";
+import { fixed, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

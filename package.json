@@ -5,26 +5,21 @@
   "type": "module",
   "description": "Bayesian Optimization, from first principles to preferences: an interactive book.",
   "engines": {
-    "node": ">=23.6"
+    "node": ">=24.2"
   },
   "scripts": {
-    "build": "node src/build.ts",
-    "dev": "node src/dev.ts",
+    "build": "bookkit build",
+    "dev": "bookkit dev",
     "test": "node --test 'test/*.test.ts'",
     "typecheck": "tsc --noEmit",
     "refs:extract": "node tools/refs/extract.ts",
-    "refs:enrich": "node tools/refs/enrich.ts"
+    "refs:enrich": "bookkit refs-enrich"
   },
   "dependencies": {
-    "esbuild": "^0.28.2",
-    "highlight.js": "^11.12.0",
-    "katex": "^0.19.0",
-    "markdown-it": "^15.0.2",
-    "markdown-it-attrs": "^5.0.1",
+    "bookkit": "file:../bookkit",
     "yaml": "^2.9.1"
   },
   "devDependencies": {
-    "@types/markdown-it": "^14.2.0",
     "@types/node": "^26.6.4",
     "playwright-core": "^1.63.0",
     "typescript": "^7.0.2"

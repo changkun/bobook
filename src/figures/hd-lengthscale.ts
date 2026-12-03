@@ -18,14 +18,14 @@
 // D/6 and variance 7D/180 of the squared distance are reproduced to four
 // decimals for every D shown.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { grid, linear } from "./lib/scale.ts";
+import { grid, linear } from "bookkit/figures/lib/scale.ts";
 import { axis } from "./lib/axis.ts";
 import { legend } from "./lib/plot.ts";
-import { memo } from "./lib/random.ts";
-import { fixed, tpl } from "./lib/format.ts";
+import { memo } from "bookkit/figures/lib/random.ts";
+import { fixed, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

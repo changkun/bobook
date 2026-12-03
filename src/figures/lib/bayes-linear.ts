@@ -6,8 +6,8 @@
 // Phi^T + s_n^2 I). The models here have at most a few weights, so dense
 // inverses of M x M matrices are fine.
 
-import { cholesky, cholSolve, logDetFromChol, matVec, spdInverse, zeros, type Mat, type Vec } from "./linalg.ts";
-import { normals, type Rng } from "./random.ts";
+import { cholesky, cholSolve, logDetFromChol, matVec, spdInverse, zeros, type Mat, type Vec } from "bookkit/figures/lib/linalg.ts";
+import { normals, type Rng } from "bookkit/figures/lib/random.ts";
 
 export interface BlrPosterior {
   mean: Vec;

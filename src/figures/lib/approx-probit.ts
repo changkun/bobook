@@ -8,8 +8,8 @@
 // Gaussian variational approximation by coordinate ascent, and elliptical
 // slice sampling.
 
-import { Phi, logPhi, millsInv, phi } from "./stats.ts";
-import { normal, rng } from "./random.ts";
+import { Phi, logPhi, millsInv, phi } from "bookkit/figures/lib/stats.ts";
+import { normal, rng } from "bookkit/figures/lib/random.ts";
 
 export interface Gauss1 { mean: number; sd: number }
 

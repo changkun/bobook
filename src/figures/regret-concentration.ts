@@ -17,14 +17,14 @@
 // exceeds theta + a, 1 - (1 - p)^T. The readout gives each curve's value at
 // the marked n and the n from which each falls below 0.05.
 
-import { defineFigure, type Lang, type State } from "./types.ts";
-import { el, g, svg, text } from "./lib/svg.ts";
+import { defineFigure, type Lang, type State } from "bookkit/figures/types.ts";
+import { el, g, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { log as logScale } from "./lib/scale.ts";
+import { log as logScale } from "bookkit/figures/lib/scale.ts";
 import { axis } from "./lib/axis.ts";
 import { legend } from "./lib/plot.ts";
-import { memo } from "./lib/random.ts";
-import { sig, tpl } from "./lib/format.ts";
+import { memo } from "bookkit/figures/lib/random.ts";
+import { sig, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

@@ -7,11 +7,11 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
-import { parseBib, people } from "../src/pipeline/bib.ts";
-import { loadFigures } from "../src/figures/registry.ts";
-import { defaults } from "../src/figures/lib/params.ts";
-import { STATIC_WIDTHS } from "../src/figures/static.ts";
-import type { AnyFigure } from "../src/figures/types.ts";
+import { parseBib, people } from "bookkit/pipeline/bib.ts";
+import { loadFigures } from "bookkit/figures/registry.ts";
+import { defaults } from "bookkit/figures/lib/params.ts";
+import { STATIC_WIDTHS } from "bookkit/figures/static.ts";
+import type { AnyFigure } from "bookkit/figures/types.ts";
 
 const errors: string[] = [];
 const figures = await loadFigures(errors);

@@ -34,13 +34,13 @@
 // one with the higher mean exceeds a draw from the other with probability
 // Φ(|d|/√2) (the probability of superiority).
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, labelWidth, linePath, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, labelWidth, linePath, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { grid, linear } from "./lib/scale.ts";
+import { grid, linear } from "bookkit/figures/lib/scale.ts";
 import { axis } from "./lib/axis.ts";
-import { Phi, normalPdf } from "./lib/stats.ts";
-import { fixed, tpl } from "./lib/format.ts";
+import { Phi, normalPdf } from "bookkit/figures/lib/stats.ts";
+import { fixed, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

@@ -14,16 +14,16 @@
 // posterior variance), which reaches at least (1 - 1/e) of the maximum, so
 // the plotted bound can only understate the theorem's.
 
-import { defineFigure, tr, type State } from "./types.ts";
-import { el, g, svg, text } from "./lib/svg.ts";
+import { defineFigure, tr, type State } from "bookkit/figures/types.ts";
+import { el, g, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { grid, linear, log as logScale } from "./lib/scale.ts";
+import { grid, linear, log as logScale } from "bookkit/figures/lib/scale.ts";
 import { axis } from "./lib/axis.ts";
 import { kernel, samplePrior, type KernelName, type X } from "./lib/gp.ts";
-import { latinHypercube } from "./lib/nd.ts";
+import { latinHypercube } from "bookkit/figures/lib/nd.ts";
 import type { Frame, Swatch } from "./lib/plot.ts";
-import { memo, normal, rng } from "./lib/random.ts";
-import { fixed, sig, tpl } from "./lib/format.ts";
+import { memo, normal, rng } from "bookkit/figures/lib/random.ts";
+import { fixed, sig, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

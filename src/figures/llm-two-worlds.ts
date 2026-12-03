@@ -21,16 +21,16 @@
 // pair is drawn from a Poisson (normal for large means) and its wins from a
 // binomial (normal for large counts), so the cost is constant in N.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, labelWidth, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, labelWidth, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { grid, linear } from "./lib/scale.ts";
-import { cholesky, cholSolve, spdInverse } from "./lib/linalg.ts";
-import { memo, normal, rng, type Rng } from "./lib/random.ts";
-import { sigmoid } from "./lib/stats.ts";
+import { grid, linear } from "bookkit/figures/lib/scale.ts";
+import { cholesky, cholSolve, spdInverse } from "bookkit/figures/lib/linalg.ts";
+import { memo, normal, rng, type Rng } from "bookkit/figures/lib/random.ts";
+import { sigmoid } from "bookkit/figures/lib/stats.ts";
 import { axis } from "./lib/axis.ts";
 import { band, clip, curve, frame, frameAxes } from "./lib/plot.ts";
-import { fixed, tpl } from "./lib/format.ts";
+import { fixed, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

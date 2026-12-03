@@ -13,17 +13,17 @@
 // simulated user answers with Thurstone noise of the chosen size on the
 // book's running objective. Everything is seeded and computed in the browser.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, labelWidth, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, labelWidth, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { linear } from "./lib/scale.ts";
+import { linear } from "bookkit/figures/lib/scale.ts";
 import { axis } from "./lib/axis.ts";
 import { kernel } from "./lib/gp.ts";
 import { expectedMax2 } from "./lib/acq.ts";
-import { Phi, millsInv } from "./lib/stats.ts";
-import { memo, rng } from "./lib/random.ts";
+import { Phi, millsInv } from "bookkit/figures/lib/stats.ts";
+import { memo, rng } from "bookkit/figures/lib/random.ts";
 import { running } from "./lib/objectives.ts";
-import { fixed, tpl } from "./lib/format.ts";
+import { fixed, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

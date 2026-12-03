@@ -9,15 +9,15 @@
 // relative to its average over the square (the overall level is not something
 // comparisons measure). The comparison graph is drawn over the maps.
 
-import { defineFigure, tr, type State } from "./types.ts";
-import { el, g, labelWidth, svg, text } from "./lib/svg.ts";
+import { defineFigure, tr, type State } from "bookkit/figures/types.ts";
+import { el, g, labelWidth, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, CATEGORICAL, TYPE } from "./lib/theme.ts";
-import { grid } from "./lib/scale.ts";
+import { grid } from "bookkit/figures/lib/scale.ts";
 import { fitPreference, kernel, predictPreference, type Duel } from "./lib/gp.ts";
-import { memo, rng } from "./lib/random.ts";
-import { Phi } from "./lib/stats.ts";
+import { memo, rng } from "bookkit/figures/lib/random.ts";
+import { Phi } from "bookkit/figures/lib/stats.ts";
 import { branin01 } from "./lib/objectives.ts";
-import { fixed, pct, tpl } from "./lib/format.ts";
+import { fixed, pct, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

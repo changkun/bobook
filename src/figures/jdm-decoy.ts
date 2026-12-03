@@ -8,12 +8,12 @@
 // two switch counts and maps every situation in attribute space. Three
 // answers per condition make this a demonstration, not a measurement.
 
-import { defineFigure, type Lang, type State } from "./types.ts";
-import { el, g, labelWidth, svg, text } from "./lib/svg.ts";
+import { defineFigure, type Lang, type State } from "bookkit/figures/types.ts";
+import { el, g, labelWidth, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { linear } from "./lib/scale.ts";
-import { rng } from "./lib/random.ts";
-import { tpl } from "./lib/format.ts";
+import { linear } from "bookkit/figures/lib/scale.ts";
+import { rng } from "bookkit/figures/lib/random.ts";
+import { tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

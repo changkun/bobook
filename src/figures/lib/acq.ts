@@ -2,7 +2,7 @@
 // posterior mean and standard deviation at a candidate and the incumbent
 // value; they are the formulas derived in the acquisition-functions chapter.
 
-import { Phi, phi } from "./stats.ts";
+import { Phi, phi } from "bookkit/figures/lib/stats.ts";
 
 // Probability of improvement over `best` by at least `xi`.
 export function pi(mu: number, sd: number, best: number, xi = 0): number {

@@ -10,12 +10,12 @@
 // simulated sessions (tools/figure-data/cs-photo-race.ts) import this file, so
 // the figure and the precomputed runs use the same model.
 
-import type { Lang } from "../types.ts";
-import { el, g } from "./svg.ts";
+import type { Lang } from "bookkit/figures/types.ts";
+import { el, g } from "bookkit/figures/lib/svg.ts";
 import { fitPreference, kernel, pointIndex, predictPreference, type Duel, type Kernel, type PrefFit, type X } from "./gp.ts";
 import { argmax, ei, expectedMax2 } from "./acq.ts";
-import { normal, rng } from "./random.ts";
-import { Phi } from "./stats.ts";
+import { normal, rng } from "bookkit/figures/lib/random.ts";
+import { Phi } from "bookkit/figures/lib/stats.ts";
 
 export type Pt = number[];
 export const D = 6;

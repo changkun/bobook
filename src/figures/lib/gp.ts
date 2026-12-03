@@ -7,9 +7,9 @@
 // regression and Section 3.4 for the Laplace approximation, adapted to the
 // pairwise likelihood whose Hessian is not diagonal.
 
-import { cholesky, cholSolve, logDetFromChol, luFactor, luSolve, solveLower, zeros, type Mat, type Vec } from "./linalg.ts";
-import { logPhi, millsInv } from "./stats.ts";
-import { normals, type Rng } from "./random.ts";
+import { cholesky, cholSolve, logDetFromChol, luFactor, luSolve, solveLower, zeros, type Mat, type Vec } from "bookkit/figures/lib/linalg.ts";
+import { logPhi, millsInv } from "bookkit/figures/lib/stats.ts";
+import { normals, type Rng } from "bookkit/figures/lib/random.ts";
 
 export type X = number | number[];
 

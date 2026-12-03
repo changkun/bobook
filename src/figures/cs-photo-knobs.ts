@@ -5,8 +5,8 @@
 // baseline that preferential optimization replaces: six sliders that
 // interact, explored by a person directly.
 
-import { defineFigure, type State } from "./types.ts";
-import { svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { svg, text } from "bookkit/figures/lib/svg.ts";
 import { TYPE } from "./lib/theme.ts";
 import { KNOBS, ORIGINAL, PHOTO_ASPECT, knobText, photo, settingsText, type Pt } from "./lib/cs-photo.ts";
 

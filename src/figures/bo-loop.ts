@@ -5,16 +5,16 @@
 // posterior, and the observations, with the newest one ringed; the bottom
 // panel shows the acquisition function and the query it picks.
 
-import { defineFigure, tr, type State } from "./types.ts";
-import { el, g, svg, text } from "./lib/svg.ts";
+import { defineFigure, tr, type State } from "bookkit/figures/types.ts";
+import { el, g, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { grid } from "./lib/scale.ts";
+import { grid } from "bookkit/figures/lib/scale.ts";
 import { fit, kernel, predict, samplePosterior } from "./lib/gp.ts";
 import { argmax, ei, pi, ucb } from "./lib/acq.ts";
-import { memo, normal, rng } from "./lib/random.ts";
+import { memo, normal, rng } from "bookkit/figures/lib/random.ts";
 import { running } from "./lib/objectives.ts";
 import { band, clip, curve, dots, frame, frameAxes, legend, vline } from "./lib/plot.ts";
-import { fixed, tpl } from "./lib/format.ts";
+import { fixed, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

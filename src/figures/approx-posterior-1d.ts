@@ -8,14 +8,14 @@
 // sampling. A table compares the mean, the standard deviation, and the
 // probability that B is in fact better.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, labelWidth, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, labelWidth, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { grid } from "./lib/scale.ts";
-import { normalPdf } from "./lib/stats.ts";
-import { memo } from "./lib/random.ts";
+import { grid } from "bookkit/figures/lib/scale.ts";
+import { normalPdf } from "bookkit/figures/lib/stats.ts";
+import { memo } from "bookkit/figures/lib/random.ts";
 import { clip, curve, frame, frameAxes } from "./lib/plot.ts";
-import { fixed, tpl } from "./lib/format.ts";
+import { fixed, tpl } from "bookkit/figures/lib/format.ts";
 import { ep, ess, exactGrid, laplace, logLik, pNegGauss, vi, type Gauss1, type Problem } from "./lib/approx-probit.ts";
 
 const labels = {

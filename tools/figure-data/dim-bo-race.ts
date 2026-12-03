@@ -31,9 +31,9 @@
 import { writeFileSync } from "node:fs";
 import { fit, kernel, predict } from "../../src/figures/lib/gp.ts";
 import { argmax, ei } from "../../src/figures/lib/acq.ts";
-import { cholesky, cholSolve, zeros } from "../../src/figures/lib/linalg.ts";
-import { rng } from "../../src/figures/lib/random.ts";
-import { candidates, latinHypercube, uniformPoints, type Pt } from "../../src/figures/lib/nd.ts";
+import { cholesky, cholSolve, zeros } from "bookkit/figures/lib/linalg.ts";
+import { rng } from "bookkit/figures/lib/random.ts";
+import { candidates, latinHypercube, uniformPoints, type Pt } from "bookkit/figures/lib/nd.ts";
 import { embeddedHartmann6, hartmann6 } from "../../src/figures/lib/objectives.ts";
 
 const DIMS = [6, 10, 20, 50];

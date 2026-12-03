@@ -9,14 +9,14 @@
 // optional bottom panel shows what each link charges, in negative log
 // probability, for an answer that contradicts the utility difference.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, labelWidth, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, labelWidth, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { grid } from "./lib/scale.ts";
-import { memo, normal, rng } from "./lib/random.ts";
-import { Phi, logPhi, normalPdf, sigmoid } from "./lib/stats.ts";
+import { grid } from "bookkit/figures/lib/scale.ts";
+import { memo, normal, rng } from "bookkit/figures/lib/random.ts";
+import { Phi, logPhi, normalPdf, sigmoid } from "bookkit/figures/lib/stats.ts";
 import { curve, frame, frameAxes, clip } from "./lib/plot.ts";
-import { fixed, tpl } from "./lib/format.ts";
+import { fixed, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

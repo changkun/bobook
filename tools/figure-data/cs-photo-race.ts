@@ -18,7 +18,7 @@
 import {
   ORIGINAL, fitLog, gap, nextPair, nextSlider, randomPair, simPair, simSlider, taste, type Entry, type Pt,
 } from "../../src/figures/lib/cs-photo.ts";
-import { rng } from "../../src/figures/lib/random.ts";
+import { rng } from "bookkit/figures/lib/random.ts";
 
 const TASTE_SEED = 7;
 const FORMS = ["eubo", "random", "segment", "line"] as const;

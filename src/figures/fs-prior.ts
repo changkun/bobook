@@ -7,14 +7,14 @@
 // readout compares the expected number of upward zero crossings on [0, 1]
 // (Rasmussen and Williams 2006, eq. 4.3) with the count in the drawn samples.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { grid } from "./lib/scale.ts";
+import { grid } from "bookkit/figures/lib/scale.ts";
 import { kernel, samplePrior, type KernelName } from "./lib/gp.ts";
-import { memo, rng } from "./lib/random.ts";
+import { memo, rng } from "bookkit/figures/lib/random.ts";
 import { band, clip, curve, frame, frameAxes, hitArea, legend } from "./lib/plot.ts";
-import { sig, tpl } from "./lib/format.ts";
+import { sig, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

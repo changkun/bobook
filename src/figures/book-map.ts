@@ -3,8 +3,8 @@
 // chapter to see what it builds on (above it) and what builds on it (below),
 // with its title and a link to open it.
 
-import { defineFigure, type Lang, type State } from "./types.ts";
-import { el, esc, g, svg, text } from "./lib/svg.ts";
+import { defineFigure, type Lang, type State } from "bookkit/figures/types.ts";
+import { el, esc, g, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
 
 interface Ch { n: number; title: string; zh: string; href: string; part: number }

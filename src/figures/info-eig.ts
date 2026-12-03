@@ -10,15 +10,15 @@
 // psychophysics, which choose each stimulus to maximize the expected
 // information about a perceptual threshold.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { clamp, grid } from "./lib/scale.ts";
-import { Phi } from "./lib/stats.ts";
-import { rng } from "./lib/random.ts";
-import { fmtNumbers, parseNumbers, validNumbers } from "./lib/params.ts";
+import { clamp, grid } from "bookkit/figures/lib/scale.ts";
+import { Phi } from "bookkit/figures/lib/stats.ts";
+import { rng } from "bookkit/figures/lib/random.ts";
+import { fmtNumbers, parseNumbers, validNumbers } from "bookkit/figures/lib/params.ts";
 import { frame, frameAxes, hitArea, legend } from "./lib/plot.ts";
-import { fixed, tpl } from "./lib/format.ts";
+import { fixed, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

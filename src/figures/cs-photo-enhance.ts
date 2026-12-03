@@ -18,13 +18,13 @@
 // simulated mode a hidden taste answers instead, so the result can be checked
 // against a known favorite.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { clamp, linear } from "./lib/scale.ts";
-import { bandPath, linePath } from "./lib/svg.ts";
-import { memo, rng } from "./lib/random.ts";
-import { tpl } from "./lib/format.ts";
+import { clamp, linear } from "bookkit/figures/lib/scale.ts";
+import { bandPath, linePath } from "bookkit/figures/lib/svg.ts";
+import { memo, rng } from "bookkit/figures/lib/random.ts";
+import { tpl } from "bookkit/figures/lib/format.ts";
 import {
   KNOBS, ORIGINAL, PHOTO_ASPECT, fitLog, fmtLog, gap, knobText, lerp, nextPair, nextSlider, parseLog, photo, round3, settingsText,
   simPair, simSlider, slices, taste, validLog, type Entry, type Pt,

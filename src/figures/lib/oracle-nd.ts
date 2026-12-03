@@ -5,9 +5,9 @@
 
 import { fitPreference, kernel, pointIndex, predictPreference, type Duel, type X } from "./gp.ts";
 import { argmax, expectedMax2 } from "./acq.ts";
-import { Phi } from "./stats.ts";
-import { rng } from "./random.ts";
-import { candidates } from "./nd.ts";
+import { Phi } from "bookkit/figures/lib/stats.ts";
+import { rng } from "bookkit/figures/lib/random.ts";
+import { candidates } from "bookkit/figures/lib/nd.ts";
 
 export const SIGMA = 0.12; // the model's assumed answer noise
 // Lengthscale grows with dimension (see the high-dimensions chapter).

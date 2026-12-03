@@ -11,14 +11,14 @@
 // for the forced choice. The forced choice is a garbling of the three-answer
 // response, so by the data-processing inequality it never carries more.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { grid } from "./lib/scale.ts";
-import { Phi, normalPdf } from "./lib/stats.ts";
+import { grid } from "bookkit/figures/lib/scale.ts";
+import { Phi, normalPdf } from "bookkit/figures/lib/stats.ts";
 import { curve, frame, frameAxes, hitArea, legend } from "./lib/plot.ts";
-import { memo } from "./lib/random.ts";
-import { fixed, tpl } from "./lib/format.ts";
+import { memo } from "bookkit/figures/lib/random.ts";
+import { fixed, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

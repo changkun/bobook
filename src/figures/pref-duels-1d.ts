@@ -9,17 +9,17 @@
 // marked. The objective is drawn shifted and scaled to fit the posterior mean,
 // because comparisons identify a utility only up to shift and scale.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, labelWidth, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, labelWidth, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, CATEGORICAL, TYPE } from "./lib/theme.ts";
-import { grid } from "./lib/scale.ts";
+import { grid } from "bookkit/figures/lib/scale.ts";
 import { fitPreference, kernel, pointIndex, predictPreference, type Duel, type X } from "./lib/gp.ts";
-import { fmtDuels, parseDuels, parseNumbers, validDuels, validNumbers } from "./lib/params.ts";
-import { memo, rng } from "./lib/random.ts";
-import { Phi } from "./lib/stats.ts";
+import { fmtDuels, parseDuels, parseNumbers, validDuels, validNumbers } from "bookkit/figures/lib/params.ts";
+import { memo, rng } from "bookkit/figures/lib/random.ts";
+import { Phi } from "bookkit/figures/lib/stats.ts";
 import { running } from "./lib/objectives.ts";
 import { band, clip, curve, frame, frameAxes, hitArea } from "./lib/plot.ts";
-import { fixed, tpl } from "./lib/format.ts";
+import { fixed, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

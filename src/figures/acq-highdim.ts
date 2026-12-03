@@ -12,17 +12,17 @@
 // magnitude below its maximum, which is why practical maximizers screen
 // candidates near the data and then climb with gradients.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { linear } from "./lib/scale.ts";
+import { linear } from "bookkit/figures/lib/scale.ts";
 import { axis } from "./lib/axis.ts";
 import { fit, kernel, predict } from "./lib/gp.ts";
 import { ei } from "./lib/acq.ts";
-import { memo, rng } from "./lib/random.ts";
+import { memo, rng } from "bookkit/figures/lib/random.ts";
 import { hartmann6, embeddedHartmann6 } from "./lib/objectives.ts";
-import { candidates, dist, latinHypercube, uniformPoints } from "./lib/nd.ts";
-import { sig, tpl } from "./lib/format.ts";
+import { candidates, dist, latinHypercube, uniformPoints } from "bookkit/figures/lib/nd.ts";
+import { sig, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {

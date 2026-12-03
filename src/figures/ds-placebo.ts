@@ -8,12 +8,12 @@
 // that a Thurstonian model with a no-preference option (the 2-AC model) would
 // infer from the placebo answers.
 
-import { defineFigure, type State } from "./types.ts";
-import { el, g, labelWidth, svg, text } from "./lib/svg.ts";
+import { defineFigure, type State } from "bookkit/figures/types.ts";
+import { el, g, labelWidth, svg, text } from "bookkit/figures/lib/svg.ts";
 import { C, TYPE } from "./lib/theme.ts";
-import { memo, rng } from "./lib/random.ts";
-import { PhiInv } from "./lib/stats.ts";
-import { fixed, tpl } from "./lib/format.ts";
+import { memo, rng } from "bookkit/figures/lib/random.ts";
+import { PhiInv } from "bookkit/figures/lib/stats.ts";
+import { fixed, tpl } from "bookkit/figures/lib/format.ts";
 
 const labels = {
   en: {
