@@ -349,9 +349,11 @@ details.callout[open] > summary::before { content: "▾ "; }
 .fig-open { display: block; margin: 6px 0 2px auto; }
 .fig-open[hidden] { display: none; }
 @media print { .fig-open { display: none; } }
-.fig-large { position: fixed; inset: 0; z-index: 90; display: flex; flex-direction: column; background: var(--fig-paper); color: var(--ink); touch-action: none; overscroll-behavior: contain; }
+.fig-large { position: fixed; inset: 0; z-index: 90; display: flex; flex-direction: column; background: var(--fig-paper); color: var(--ink); touch-action: none; overscroll-behavior: contain; text-wrap: pretty; }
 .fig-large-bar { display: flex; align-items: center; gap: 8px; padding: max(8px, env(safe-area-inset-top)) 12px 8px; border-bottom: 1px solid var(--rule); background: var(--bg); }
-.fig-large-title { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 600 13.5px/1.3 var(--font-ui); color: var(--ink); }
+/* This book's figure titles run to a hundred characters, so the title wraps
+   beside the buttons rather than ending in an ellipsis after a few words. */
+.fig-large-title { flex: 1; min-width: 0; overflow-wrap: break-word; text-wrap: balance; font: 600 13.5px/1.3 var(--font-ui); color: var(--ink); }
 .fig-large-view { position: relative; flex: 1 1 auto; min-height: 0; overflow: hidden; touch-action: none; }
 .fig-large-canvas { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
 .fig-large-panel { container-type: inline-size; flex: 0 1 auto; max-height: 38vh; overflow: auto; overscroll-behavior: contain; touch-action: pan-y; padding: 8px 12px max(8px, env(safe-area-inset-bottom)); border-top: 1px solid var(--rule); background: var(--bg); }
