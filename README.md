@@ -14,8 +14,7 @@
 
 An interactive book about optimizing what you cannot write down: functions
 that are expensive to evaluate, and preferences that only a person can judge.
-Read it at **[changkun.de/bobook](https://changkun.de/bobook/)**, in
-[English](https://changkun.de/bobook/en/) or [中文](https://changkun.de/bobook/zh/).
+Read it at **[changkun.de/bobook](https://changkun.de/bobook/)**.
 
 The book starts from the probability and linear algebra a software engineer
 may not have used since school, builds Gaussian processes, the analysis behind
@@ -26,8 +25,7 @@ was used with real people, how it relates to the preference models behind
 large language models, and what psychology, neuroscience, economics, and
 philosophy say about whether a preference is there to be found.
 
-**47 chapters in 10 parts · 101 interactive figures · 1,240 cited works ·
-English and Chinese**
+**47 chapters in 10 parts · 101 interactive figures · 1,240 cited works**
 
 ## Figures you can use
 
