@@ -4,7 +4,7 @@
 import { defineBook } from "bookkit/config.ts";
 
 export default defineBook({
-  bookkit: "022224a1e6414530fe291d5a99c31cfb4bb256a2",
+  bookkit: "e88b8615e16beeed6da5fd1c085d3eb320d934cc",
   stylesheet: "src/styles/book.css",
   cover: "src/cover.ts",
   client: "src/client/book.ts",
